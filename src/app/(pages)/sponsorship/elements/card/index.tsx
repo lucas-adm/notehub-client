@@ -24,7 +24,7 @@ export const Card = ({ token, ...rest }: CardProps) => (
             </header>
             <Benefits>
                 <Benefit>Distintivo exclusivo</Benefit>
-                <Benefit.Image>Gent IA</Benefit.Image>
+                <Benefit.Icon>Gent IA</Benefit.Icon>
                 <Benefit>Avatar animado</Benefit>
             </Benefits>
             <Form.Sponsorship.Payment token={token} />
